@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lake View Coffee Roastery | Home</title>
+  <link rel="stylesheet" href="css/style.css"> <!-- EXTERNAL CSS -->
+  <style>
+    /* INTERNAL CSS in head: overrides the external p color on this page (cascade) */
+    main p { color: #4a2c1a; }
+    .intro { font-size: 1.15em; }
+  </style>
+</head>
+<body>
+  <!-- SEMANTIC: header and nav (INTERNAL LINKS) -->
+  <header>
+    <h1>Lake View Coffee Roastery</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <a href="citations.html">Image Credits</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <!-- SEMANTIC: figure with caption -->
+      <figure>
+        <img src="images/hero.jpg" alt="Fresh roasted coffee beans in a roasting tray">
+        <figcaption>Fresh roasted beans. Photo credit on the <a href="citations.html">Image Credits</a> page.</figcaption>
+      </figure>
+      <h2>Small-Batch Coffee, Roasted by the Lake</h2>
+      <!-- PARAGRAPH/CHARACTER FORMATTING: p, strong, em, br, mark -->
+      <p class="intro">We roast <strong>ethically sourced</strong> beans in small batches, so every cup is <em>fresh and full of flavor</em>.</p>
+      <p>Open daily at the shop.<br>Come taste what we are roasting this week.</p>
+      <!-- INLINE CSS: overrides head and external styles -->
+      <p style="color: #6F4E37;">Looking for something special? Try our <mark>seasonal pop-up café</mark>.</p>
+      <p><a href="menu.html">View Our Menu</a> | <a href="events.html">See Upcoming Events</a></p>
+    </section>
+    <aside>
+      <h2>Why Choose Us</h2>
+      <ul>
+        <li>Direct trade with farms</li>
+        <li>Roasted in-house</li>
+        <li>Community events every week</li>
+      </ul>
+    </aside>
+  </main>
+  <footer>
+    <p>Follow us:
+      <!-- EXTERNAL LINKS open in a new tab -->
+      <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> |
+      <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+      <a href="https://www.yelp.com" target="_blank" rel="noopener">Yelp</a>
+    </p>
+  </footer>
+</body>
+</html>
